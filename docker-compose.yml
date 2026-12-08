@@ -1,0 +1,13 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: smartbus-mongo
+    ports:
+      - "27017:27017"
+
+  riak:
+    image: basho/riak-kv
+    container_name: smartbus-riak
+    ports:
+      - "8087:8087"
+      - "8098:8098"
