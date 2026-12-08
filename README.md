@@ -4,7 +4,6 @@ Projeto da disciplina **Banco de Dados II** (IFPB - Campus Santa Rita) implement
 
 **Integrantes:**
 * José Willian Padilha de Lima da Silva
-* [Nome do(a) integrante da dupla]
 
 ---
 
